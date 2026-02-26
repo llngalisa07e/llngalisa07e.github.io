@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Comic Sans MS;
+  text-align: center;
+}
+
+header {
+  background: orange;
+  color: white;
+  padding: 20px;
+}
+
+nav {
+  margin: 40px 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 20px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: darkblue;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: red;
+}
+
+section {
+  display: none;
+  margin-top: 30px;
+}
+
+section:target {
+  display: block;
+}
+
+.caja { 
+  text-align: right;
+  margin-top: 450px;
+}
+
+.ezz {
+  border: solid black 2px;
+  margin-left: 500px;
+  margin-right: 500px;
+}
